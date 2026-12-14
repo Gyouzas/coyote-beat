@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/Gyouzas/coyote-beat?label=release)](https://github.com/Gyouzas/coyote-beat/releases/latest)
 [![Download](https://img.shields.io/badge/download-CoyoteBeat.exe-0078D4)](https://github.com/Gyouzas/coyote-beat/releases/download/v1.0/CoyoteBeat.exe)
-[![License](https://img.shields.io/badge/license-not%20specified-lightgrey)](#)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 监听电脑上**网易云音乐**正在播放的歌，抓系统声音算出节拍，把节奏映射成郊狼（DG-LAB 3.0）的通道强度，强度在 **20~80** 之间随鼓点起伏。音乐一暂停就平滑回落。
 
@@ -265,3 +265,8 @@ run.bat            启动图形界面（首次自动装依赖）
 build_exe.spec     PyInstaller 打包配置（单文件 exe）
 dist\CoyoteBeat.exe 打包产物：免安装单文件客户端
 ```
+
+
+## 许可证
+
+MIT License，见 [LICENSE](LICENSE)。可自由使用、修改、分发，包括商业用途，保留版权声明即可。
