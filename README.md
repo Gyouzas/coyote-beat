@@ -1,18 +1,26 @@
 # 郊狼 × 网易云音乐 节奏联动
 
+[![Release](https://img.shields.io/github/v/release/Gyouzas/coyote-beat?label=release)](https://github.com/Gyouzas/coyote-beat/releases/latest)
+[![Download](https://img.shields.io/badge/download-CoyoteBeat.exe-0078D4)](https://github.com/Gyouzas/coyote-beat/releases/download/v1.0/CoyoteBeat.exe)
+[![License](https://img.shields.io/badge/license-not%20specified-lightgrey)](#)
+
 监听电脑上**网易云音乐**正在播放的歌，抓系统声音算出节拍，把节奏映射成郊狼（DG-LAB 3.0）的通道强度，强度在 **20~80** 之间随鼓点起伏。音乐一暂停就平滑回落。
 
 两种用法：**图形客户端**（Win11 风格，推荐）和**命令行版本**（调试用）。
 
-![扫码连接](界面-扫码连接.png)
+![扫码连接](界面-默认.png)
 
-连接成功后二维码卡片收起，窗口自动变矮，显示「已连接」：
+连接成功后二维码卡片收起，窗口自动变矮，显示「已连接」，下方开始显示正在播放的歌：
 
-![已连接](界面-已连接.png)
+![播放中](界面-网页哔哩哔哩.png)
+
+## 下载
+
+现成版本在 Releases：**[郊狼节奏 1.0](https://github.com/Gyouzas/coyote-beat/releases/tag/v1.0)** → 下载 `CoyoteBeat.exe`（约 70 MB，单文件免安装）。
 
 ## 直接用 exe（免安装，推荐发给别人）
 
-`dist\CoyoteBeat.exe` 是**单文件、免安装**版本，约 63 MB，不装 Python、不装任何依赖，拷到别的电脑双击就能跑。
+`dist\CoyoteBeat.exe` 是**单文件、免安装**版本，约 70 MB，不装 Python、不装任何依赖，拷到别的电脑双击就能跑。
 
 - 首次启动要自解压，约 3~8 秒；之后热启动更快
 - 目标机要求：Windows 10 1809 及以上 / Windows 11（64 位），Win11 下才有云母和圆角
